@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind CSS Example</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans bg-gray-lighter">
+    <!--Navigation Area-->
+    <div class="">
+        <!--Top Nav-->
+        <div class="bg-gray-600"><!--responsive-->
+            <div class="container  mx-auto  px-4">
+                <div class=" flex items-center sm:justify-between  py-4">
+                    <div class="w-1/4 sm:hidden"><!--svg first sm hideedn makes it shiow in small screen but absent in large-->
+                        <svg class="h-10 w-10 fill-current" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                        </svg>
+        
+                    </div>
+                    <div class="  w-1/2 sm:w-auto text-center text-white text-3xl font-medium"><!--cointoad second-->
+                        Cointoad
+            
+                    </div>
+                    <div class="w-1/4 inline-block sm:w-auto sm:flex text-right "><!--image 3rd-->
+                        <div>
+                            <img class="h-8 w-8 block rounded-full" src="mans.jpg" alt="Beautiful house ">
+                        </div>
+                        <div class="hidden sm:block sm:flex sm:items-center ml-2">
+                            <span class="text-white text-sm mr-1 text-3xl font-bold">Lennox Mugumira</span>
+                            <div> <!--divto avoid flex shrink behaviour-->
+                                <svg class="fill-current text-white h-4 w-4 opacity-50 block" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="size-6">
+                                    <path strokeLinecap="round" strokeLinejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                                  </svg> 
+                            </div>
+                            </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--secondary Navigation Area-->
+        <div class=" hidden bg-blue-600 sm:bg-white sm:block sm:border-b">
+            <div class="container mx-auto px-4">
+                <div class="sm:flex">
+                    <div class="flex -mb-px  mr-6 text-2xl">
+                        <a  href="#" class="text-white sm:text-blue-600 flex items-center py-4 border-b border-blue-900">
+                            <svg  class="w-4 h-4 fill-current mr-2  " xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 0 1 6 3.75h2.25A2.25 2.25 0 0 1 10.5 6v2.25a2.25 2.25 0 0 1-2.25 2.25H6a2.25 2.25 0 0 1-2.25-2.25V6ZM3.75 15.75A2.25 2.25 0 0 1 6 13.5h2.25a2.25 2.25 0 0 1 2.25 2.25V18a2.25 2.25 0 0 1-2.25 2.25H6A2.25 2.25 0 0 1 3.75 18v-2.25ZM13.5 6a2.25 2.25 0 0 1 2.25-2.25H18A2.25 2.25 0 0 1 20.25 6v2.25A2.25 2.25 0 0 1 18 10.5h-2.25a2.25 2.25 0 0 1-2.25-2.25V6ZM13.5 15.75a2.25 2.25 0 0 1 2.25-2.25H18a2.25 2.25 0 0 1 2.25 2.25V18A2.25 2.25 0 0 1 18 20.25h-2.25A2.25 2.25 0 0 1 13.5 18v-2.25Z" />
+                              </svg>
+                            Dashboard
+                        </a>
+                    </div>
+                    <div class="flex -mb-px mr-6 text-2xl">
+                        <a  href="#" class="no-underline text:white opacity-50 sm:opacity-100 sm:text-gray-dark flex items-center py-4 border-b border-transparent hover:opacity-100 sm:hover:border-gray-900">
+                            <svg class="w-4 h-4 fill-current mr-2  " xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M7.5 21 3 16.5m0 0L7.5 12M3 16.5h13.5m0-13.5L21 7.5m0 0L16.5 12M21 7.5H7.5" />
+                              </svg>
+                            Buy/Sell
+                        </a>
+                    </div>
+                    <div class="flex -mb-px mr-6 text-2xl">
+                        <a  href="#" class="no-underline text:white opacity-50 sm:opacity-100 sm:text-gray-dark flex items-center py-4 border-b border-transparent hover:opacity-100 sm:hover:border-gray-900">
+                            <svg  class="w-4 h-4 fill-current mr-2  "  xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="size-6">
+                                <path strokeLinecap="round" strokeLinejoin="round" d="M21 12a2.25 2.25 0 0 0-2.25-2.25H15a3 3 0 1 1-6 0H5.25A2.25 2.25 0 0 0 3 12m18 0v6a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 18v-6m18 0V9M3 12V9m18 0a2.25 2.25 0 0 0-2.25-2.25H5.25A2.25 2.25 0 0 0 3 9m18 0V6a2.25 2.25 0 0 0-2.25-2.25H5.25A2.25 2.25 0 0 0 3 6v3" />
+                              </svg>
+                            Accounts
+                        </a>
+                    </div>
+                    <div class="flex -mb-px mr-6 text-2xl">
+                        <a  href="#" class="no-underline text:white opacity-50 sm:opacity-100 sm:text-gray-dark flex items-center py-4 border-b border-transparent hover:opacity-100 sm:hover:border-gray-900">
+                            <svg class="w-4 h-4 fill-current mr-2  "   xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="size-6">
+                                <path strokeLinecap="round" strokeLinejoin="round" d="M11.42 15.17 17.25 21A2.652 2.652 0 0 0 21 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 1 1-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 0 0 4.486-6.336l-3.276 3.277a3.004 3.004 0 0 1-2.25-2.25l3.276-3.276a4.5 4.5 0 0 0-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437 1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008Z" />
+                              </svg>
+                            Tools
+                        </a>
+                    </div>
+                    <div class="flex -mb-px mr-6 text-2xl">
+                        <a  href="#" class="no-underline text:white opacity-50 sm:opacity-100 sm:text-gray-dark flex items-center py-4 border-b border-transparent hover:opacity-100 sm:hover:border-gray-900">
+                            <svg class="w-4 h-4 fill-current mr-2  " xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="size-6">
+                                <path strokeLinecap="round" strokeLinejoin="round" d="M16.712 4.33a9.027 9.027 0 0 1 1.652 1.306c.51.51.944 1.064 1.306 1.652M16.712 4.33l-3.448 4.138m3.448-4.138a9.014 9.014 0 0 0-9.424 0M19.67 7.288l-4.138 3.448m4.138-3.448a9.014 9.014 0 0 1 0 9.424m-4.138-5.976a3.736 3.736 0 0 0-.88-1.388 3.737 3.737 0 0 0-1.388-.88m2.268 2.268a3.765 3.765 0 0 1 0 2.528m-2.268-4.796a3.765 3.765 0 0 0-2.528 0m4.796 4.796c-.181.506-.475.982-.88 1.388a3.736 3.736 0 0 1-1.388.88m2.268-2.268 4.138 3.448m0 0a9.027 9.027 0 0 1-1.306 1.652c-.51.51-1.064.944-1.652 1.306m0 0-3.448-4.138m3.448 4.138a9.014 9.014 0 0 1-9.424 0m5.976-4.138a3.765 3.765 0 0 1-2.528 0m0 0a3.736 3.736 0 0 1-1.388-.88 3.737 3.737 0 0 1-.88-1.388m2.268 2.268L7.288 19.67m0 0a9.024 9.024 0 0 1-1.652-1.306 9.027 9.027 0 0 1-1.306-1.652m0 0 4.138-3.448M4.33 16.712a9.014 9.014 0 0 1 0-9.424m4.138 5.976a3.765 3.765 0 0 1 0-2.528m0 0c.181-.506.475-.982.88-1.388a3.736 3.736 0 0 1 1.388-.88m-2.268 2.268L4.33 7.288m6.406 1.18L7.288 4.33m0 0a9.024 9.024 0 0 0-1.652 1.306A9.025 9.025 0 0 0 4.33 7.288" />
+                              </svg>
+                            Settings
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container mx-auto sm:px-4 pt-6 pb-12 "><!--container right away-->
+            <div class="bg-white border sm:rounded  sm:border-r-0 sm:border-l-0 shadow mb-12">
+               <div class="bottom-b px-6">
+                <div class="flex justify-between -mb-px">
+                    <div class="hidden text-blue-600 TEXT-XL"><!--brought in as a result of responsiveness-->
+                        Price Charts
+
+                    </div>
+                    <div class="hidden sm:flex" >
+                        <button class="text-green-500 font-bold text-2xl " type="button"  class="appearance-none py-4 text-blue-600 border-b border-blue-900 mr-4 ">
+                            Bitcoin &middot;CAS$21,300.01
+                        </button>
+                        <button class="text-green-500 font-bold text-2xl pl-3" type="button" class="appearance-none py-4 text-gray-dark border-b border-transparent hover:border-green-900  border-blue-900 mr-4">
+                            Etherium &middot;CAS$884.80
+                        </button>
+                        <button  class="text-green-500 font-bold text-2xl pl-3" type="button" class="appearance-none py-4 text-gray-dark border-b border-transparent hover:border-green-900 border-blue-900">
+                            Litcoin &middot;CAS$358.50
+                        </button>
+                    </div>
+                    <div class="flex justify-between -mb-px">
+                        <div class="flex text-sm" >
+                            <button class="text-green-500 font-bold text-2xl "  type="button" class="appearance-none py-4 text-gray-dark border-b border-transparent hover:border-green-900  border-blue-900 mr-4">
+                               1H
+                            </button>
+                            <button class="text-green-500 font-bold text-2xl pl-2"  type="bgreenn5 class="appearance2none py-4 text-gray-dark border-b border-transparent hover:border-green-900  border-blue-900 mr-4">
+                                1D
+                            </button>
+                            <button class="text-green-500 font-bold text-2xl pl-2"  type="button" class="appearance-none py-4 text-gray-dark border-b border-transparent hover:border-green-900  border-blue-900 mr-4">
+                                1W
+                            </button>
+                            <button class="text-green-500 font-bold text-2xl pl-2"  type="button" class="appearance-none py-4 text-gray-dark border-b border-transparent hover:border-green-900  border-blue-900 mr-4">
+                                1Y
+                            </button>
+                            <button class="text-green-500 font-bold text-2xl pl-2 pr-2"  type="button" class="appearance-none py-4 text-gray-dark border-b border-transparent hover:border-green-900  border-blue-900 ">
+                                ALL
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class=" items-center px-6 sm:hidden  "><!--as a result of responsiveness on normal-->
+                    <div class="flex  py-6">
+                        <div class="text-gray-500">
+                            <div class="text-gray-darker mb-2">
+                                <span class="text-3xl align-top">+CA$</span>
+                                <span class="text-5xl">21,404</span>
+                                <span class="text-3xl align-top">.74</span>
+                            </div>
+                            <div class="text-green-500 flex items-centertext-sm">        
+                                &uarr; CAS$884.80                            
+                            </div>
+                        </div>
+                        <div>
+                            <div class=" flex-shrink  inline-block relative pl-8">
+                                <select class="block appearance-none w-full border rounded border-gray-900 hover:border-gray-600 px-4 py-2 pr-8 ">
+                                    <option >BTC</option>
+                                    <option >ETH</option>
+                                    <option >LTC</option>
+                                </select>
+                                <div class="pointer-events-none absolute pin-y pin-r flex items-center px-2 text-gray-700">
+                                    <svg class="fill-current text-green-500 h-4 w-4 opacity-50 block" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="size-6">
+                                        <path strokeLinecap="round" strokeLinejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                                      </svg>
+                                </div>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hidden  sm:flex"><!--another part-->
+                    <div class="w-1/3 text-center py-6 mr-4">
+                        <div class="border-r">
+                            <div class="text-gray-darker mb-2">
+                                <span class="text-3xl align-top">+CA$</span>
+                                <span class="text-5xl">21,404</span>
+                                <span class="text-3xl align-top">.74</span>
+                            </div>
+                            <div class="uppercase text-gray  tracking-wide">
+                                Bitcoin Price 
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-1/3 text-center py-6">
+                        <div class="border-r">
+                            <div class="text-gray-darker mb-2 mr-4">
+                                <span class="text-3xl align-top"><span class="text-green-500 align-top">+</span>CA$</span>
+                                <span class="text-5xl">21,404</span>
+                                <span class="text-3xl align-top">.74</span>
+                            </div>
+                            <div class="uppercase text-gray  tracking-wide">
+                                Since Last Month(CAD)
+        
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-1/3 text-center py-6">
+                        <div>
+                            <div class="text-gray-darker mb-2">
+                                <span class="text-3xl align-top"><span class="text-green-500 align-top">+</span>CA$</span>
+                                <span class="text-5xl">154.47</span>
+                                <span class="text-3xl align-top">%</span>
+                            </div>
+                            <div class="uppercase text-gray  tracking-wide">
+                                Since Last Month(%)
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>                      
+        </div>
+        <div>
+            <div class="flex flex-wrap  mx-4">
+                <div class="w-full md:w-1/2 px-4">
+                    <div class="bg-white rounded border">
+                        <div class="border-b  ">
+                            <div class="flex justify-between -mb-px px-6">
+                                <h3 class="text-blue-600  py-4 font-bold text-2xl ">Your Portfolio</h3>
+                                <div>
+                                    <button  type="button" class="appearance-none py-4 text-gray-lighter border-b border-transparent hover:border-green-900 pr-14 border-blue-900 mr-4">
+                                        List
+                                    </button>
+                                    <button  type="button" class="appearance-none py-4 text-gray-lighter border-b border-transparent hover:border-green-900  border-blue-900 ">
+                                        Chart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex border-b">
+                            <div class="flex px-6 py-6 text-gray-600 text- items-center ">
+                                <div class="w-1/4 flex items-center">
+                                    <div class="bg-orange-500 rounded-full inline-flex mr-3">
+                                        <svg class="block fill-none text-blue-400 h-10 w-10 " xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="size-6">
+                                            <path strokeLinejoin="round" d="M6.75 3.744h-.753v8.25h7.125a4.125 4.125 0 0 0 0-8.25H6.75Zm0 0v.38m0 16.122h6.747a4.5 4.5 0 0 0 0-9.001h-7.5v9h.753Zm0 0v-.37m0-15.751h6a3.75 3.75 0 1 1 0 7.5h-6m0-7.5v7.5m0 0v8.25m0-8.25h6.375a4.125 4.125 0 0 1 0 8.25H6.75m.747-15.38h4.875a3.375 3.375 0 0 1 0 6.75H7.497v-6.75Zm0 7.5h5.25a3.75 3.75 0 0 1 0 7.5h-5.25v-7.5Z" />
+                                          </svg>
+                                    </div>
+                                    <span class="text-2xl font-semibold">Bitcoin</span>
+                                      
+                                </div>
+                            </div>
+                            <div class="w-1/4 flex items-center pl-4">
+                                <div class="bg-blue-300 rounded-full h-2 flex-grow mr-2">
+                                </div>
+                                100%
+                            </div>
+                            
+                            <div class="w-1/4  ">
+                                <div class="text-right py-6 text-gray-700">
+                                    0.0001 BTC
+                                </div>
+                            </div>
+                            <div class="w-1/4">
+                                <div class="text-right py-6 text-gray-700 pr-3">
+                                    CA$21.28
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex border-b">
+                            <div class="flex px-6 py-6 text-gray-600 text- items-center ">
+                                <div class="w-1/4 flex items-center">
+                                    <div class="bg-green-200 rounded-full inline-flex mr-3">
+                                        <svg class="block opacity-80 fill-none text-blue-400 h-10 w-10 " xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="size-6">
+                                            <path strokeLinecap="round" strokeLinejoin="round" d="M7.5 14.25v2.25m3-4.5v4.5m3-6.75v6.75m3-9v9M6 20.25h12A2.25 2.25 0 0 0 20.25 18V6A2.25 2.25 0 0 0 18 3.75H6A2.25 2.25 0 0 0 3.75 6v12A2.25 2.25 0 0 0 6 20.25Z" />
+                                          </svg>
+                                    </div>
+                                    <span class="text-2xl font-semibold">Etherium</span>
+                                      
+                                </div>
+                            </div>
+                            <div class="w-1/4 flex items-center  ">
+                                <div class="bg-blue-300 rounded-full h-2 flex-grow mr-2">
+                                </div>
+                                100%
+                            </div>
+                            
+                            <div class="w-1/4  ">
+                                <div class="text-right py-6 text-gray-700">
+                                    0.0001 BTC
+                                </div>
+                            </div>
+                            <div class="w-1/4">
+                                <div class="text-right py-6 text-gray-700 pr-3">
+                                    CA$21.28
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex border-b">
+                            <div class="flex px-6 py-6 text-gray-600 text- items-center ">
+                                <div class="w-1/4 flex items-center">
+                                    <div class="bg-indigo-500 rounded-full inline-flex mr-3">
+                                        <svg class="block fill-none text-blue-400 h-10 w-10 " xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="size-6">
+                                            <path strokeLinecap="round" strokeLinejoin="round" d="m8.25 7.5.415-.207a.75.75 0 0 1 1.085.67V10.5m0 0h6m-6 0h-1.5m1.5 0v5.438c0 .354.161.697.473.865a3.751 3.751 0 0 0 5.452-2.553c.083-.409-.263-.75-.68-.75h-.745M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                                        </svg>
+                                    </div>
+                                    <span class="text-2xl font-semibold">Litcoin</span>
+                                      
+                                </div>
+                            </div>
+                            <div class="w-1/4 flex items-center pl-8 ">
+                                <div class="bg-gray-500 rounded-full w-2 h-2 ml-2">
+                                </div>
+                                0%
+                            </div>
+                            
+                            <div class="w-1/4  ">
+                                <div class="text-right py-6 text-gray-700">
+                                    0.0001 BTC
+                                </div>
+                            </div>
+                            <div class="w-1/4">
+                                <div class="text-right py-6 text-gray-700 pr-3">
+                                    CA$21.28
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex border-b">
+                            <div class="flex px-6 py-6 text-gray-600 text- items-center ">
+                                <div class="w-1/4 flex items-center">
+                                    <div class="bg-orange-500 rounded-full inline-flex mr-3">
+                                        <svg class="block fill-none text-blue-400 h-10 w-10 " xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="size-6">
+                                            <path strokeLinejoin="round" d="M6.75 3.744h-.753v8.25h7.125a4.125 4.125 0 0 0 0-8.25H6.75Zm0 0v.38m0 16.122h6.747a4.5 4.5 0 0 0 0-9.001h-7.5v9h.753Zm0 0v-.37m0-15.751h6a3.75 3.75 0 1 1 0 7.5h-6m0-7.5v7.5m0 0v8.25m0-8.25h6.375a4.125 4.125 0 0 1 0 8.25H6.75m.747-15.38h4.875a3.375 3.375 0 0 1 0 6.75H7.497v-6.75Zm0 7.5h5.25a3.75 3.75 0 0 1 0 7.5h-5.25v-7.5Z" />
+                                          </svg>
+                                    </div>
+                                    <span class="text-2xl font-semibold">Bitcoin</span>
+                                      
+                                </div>
+                            </div>
+                            <div class="w-1/4 flex items-center pl-8 ">
+                                <div class="bg-indigo-500 rounded-full h-2 w-2  ml-2">
+                                </div>
+                                0%
+                            </div>
+                            
+                            <div class="w-1/4  ">
+                                <div class="text-right py-6 text-gray-700">
+                                    0.0001 BTC
+                                </div>
+                            </div>
+                            <div class="w-1/4">
+                                <div class="text-right py-6 text-gray-700  pr-3">
+                                    CA$21.28
+                                </div>
+                            </div>
+                        </div>
+                        <div class="px-6 py-4 border-b "><!--footer of the table-->
+                            <div class="text-center text-2xl text-gray-900 ">
+                                Total Balance &asymp; CA$21.28
+                            
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class=" w-full md:w-1/2 ">
+                    <div class="bg-white rounded border">
+                        <div class="border-b  ">
+                            <div class="flex justify-between -mb-px px-6">
+                                <h3 class="text-blue-600  py-4 font-bold text-2xl">Rewind</h3>
+                            </div>
+                        </div> 
+                        <div>
+                            <div class="text-center px-6 py-4 ">
+                                <div class="py-12">
+                                    <div class="mb-6">
+                                        <svg class="inline-block fill-current text-gray-800 h-20 w-20" xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="size-6">
+                                            <path strokeLinecap="round" strokeLinejoin="round" d="M15.59 14.37a6 6 0 0 1-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 0 0 6.16-12.12A14.98 14.98 0 0 0 9.631 8.41m5.96 5.96a14.926 14.926 0 0 1-5.841 2.58m-.119-8.54a6 6 0 0 0-7.381 5.84h4.8m2.581-5.84a14.927 14.927 0 0 0-2.58 5.84m2.699 2.7c-.103.021-.207.041-.311.06a15.09 15.09 0 0 1-2.448-2.448 14.9 14.9 0 0 1 .06-.312m-2.24 2.39a4.493 4.493 0 0 0-1.757 4.306 4.493 4.493 0 0 0 4.306-1.758M16.5 9a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0Z" />
+                                        </svg>
+                                    </div>
+                                    <p class="text-2xl text-gray-500 font-medium mb-4">No Buys or Sells yet</p>
+                                    <p class="text-gray-500 max-w-xs tet mx-auto font mb-6">You have successfully linked a payment method and can start buying digital currency </p>
+                                    <div class="mt-5">
+                                        <button class="text-2xl bg-blue-500 text-white rounded px-6 py-4 border-red-500">
+                                            Buy now
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</body>
+</html>
